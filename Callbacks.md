@@ -2,32 +2,28 @@ Almost every action performed by the dropdown is preceded and followed by a call
 
 ---
 
-### Dropdown
+## Dropdown
 
-#### Open
+### Open
 
-#### Close
+### Close
 
----
+### Resize
 
-### Menus
-
-#### Open
-
-#### Close
+### Reset
 
 ---
 
-### Items
+## Menus
 
-#### Select
+### Open
 
-#### Deselect
+### Close
 
 ---
 
-### Positioning
+## Items
 
-#### Resize
+### Select
 
-#### Reset
+### Deselect
