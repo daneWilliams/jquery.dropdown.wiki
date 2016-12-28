@@ -19,12 +19,6 @@ $(element).dropdown( 'close' );
 $(element).dropdown( 'resize' );
 ````
 
-### Get selected
-
-### Get value
-
-### Get text
-
 ### Update toggle text
 ````
 $(element).dropdown( 'toggleText', text );
@@ -111,6 +105,12 @@ $(element).dropdown( 'getItem', $('#item-1') );
 ````
 $(element).dropdown( 'getItem', 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx' );
 ````
+
+### Get selected
+
+### Get value
+
+### Get text
 
 ### Select
 ```
