@@ -1,3 +1,6 @@
+#### Usage
+* [Options](https://github.com/daneWilliams/jquery.dropdown/wiki/Options)
+
 #### API
 * [Methods](https://github.com/daneWilliams/jquery.dropdown/wiki/Methods)
 * [Callbacks](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks)
