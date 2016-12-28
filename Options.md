@@ -120,6 +120,11 @@ _Default value: `false`_
 
 ---
 
+### closeReset
+_Default value: `true`_
+
+---
+
 # Back
 ### backText
 _Default value: `Back`_
