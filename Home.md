@@ -2,6 +2,22 @@ jQuery Dropdown is a flexible, cross-device replacement for form selects and mul
 
 ---
 
+## Usage
+
+### [Options](https://github.com/daneWilliams/jquery.dropdown/wiki/Options)
+ * [Animation](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#animation)
+ * [Sizing/spacing](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#sizingspacing)
+ * [Keyboard navigation](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#keyboard-navigation)
+ * [Nesting](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#nesting)
+ * [Multi-select](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#multi-select)
+ * [Links](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#links)
+ * [Close](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#close)
+ * [Back](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#back)
+ * [Toggle](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#toggle)
+ * [Title](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#title)
+
+---
+
 ## API
 ### [Methods](https://github.com/daneWilliams/jquery.dropdown/wiki/Methods)
  * [Open/close dropdown](https://github.com/daneWilliams/jquery.dropdown/wiki/Methods#open)
