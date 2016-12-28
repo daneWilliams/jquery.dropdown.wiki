@@ -131,3 +131,8 @@ $(element).dropdown( 'selectValue', [ 'value1', 'value2' ], true );
 ```
 $(element).dropdown( 'deselect', '#item-1' );
 ````
+
+### Focus
+```
+$(element).dropdown( 'focus', '#item-1' );
+````
