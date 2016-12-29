@@ -17,23 +17,23 @@ The following options were removed;
 
 The following options were added;
 
-- multi _(previously `multiple`)_
-- collision
-- scrollSelected
-- minSelect
-- maxSelect
-- autoCloseMax
-- autoCloseLink
-- closeReset
-- selectLinks
-- followLinks
-- autoToggleLink
+- [multi](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#multi) _(previously `multiple`)_
+- [collision](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#collision)
+- [scrollSelected](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#scrollselected)
+- [minSelect](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#minselect)
+- [maxSelect](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#maxselect)
+- [autoCloseMax](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#autoclosemax)
+- [autoCloseLink](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#autocloselink)
+- [closeReset](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#closereset)
+- [selectLinks](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#selectlinks)
+- [followLinks](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#followlinks)
+- [autoToggleLink](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#autotogglelink)
 
 ### Modified
 
 The following options were modified;
 
-- autoResize _(default changed from `300` to `200`)_
+- [autoResize](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#autoresize) _(default changed from `300` to `200`)_
 - classes _(default icon classes removed, now added with CSS)_
 
 ---
