@@ -13,7 +13,7 @@ _Default value: `easeInOutCirc`_
 
 ---
 
-## Sizing/spacing
+## Positioning
 ### margin
 _Default value: `20`_
 
@@ -33,6 +33,12 @@ _Default value: `200`_
 - The number of ms to set the resize timer interval to. 
 - This checks the amount of available space when the window changes size and resizes the dropdown if needed. 
 - Set 0 to disable automatic resizing.
+
+
+### scrollSelected
+_Default value: `true`_
+
+- Scroll to first selected item when the dropdown or a menu is opened.
 
 ---
 
@@ -70,67 +76,92 @@ _Default value: `false`_
 
 
 ### minSelect
-- _Default value: `false`_
+_Default value: `false`_
+
+- Minimum number of selectable items.
 
 
 ### maxSelect
-- _Default value: `false`_
+_Default value: `false`_
+
+- Maximum number of selectable items.
 
 ---
 
 ## Links
 ### selectLinks
-- _Default value: `false`_
+_Default value: `false`_
+
+- Whether or not to make links selectable.
 
 
 ### followLinks
 _Default value: `true`_
 
+- Whether or not to follow link URLs.
 
 ## Close
 ### closeText
-- _Default value: `Close`_
+_Default value: `Close`_
 
+- Text used for the close button.
 
 ### autoClose
-- _Default value: `true`_
+_Default value: `true`_
 
+- Whether or not to close automatically when the dropdown loses focus.
 
 ### autoCloseMax
-- _Default value: `true`_
+_Default value: `true`_
 
+- Whether or not to close the dropdown when the maximum number of selectable items has been reached.
 
 ### autoCloseLink
-- _Default value: `false`_
+_Default value: `false`_
 
+- Whether or not to close the dropdown when a link is clicked.
 
 ### closeReset
-- _Default value: `true`_
+_Default value: `true`_
 
+- Whether or not to reset the dropdown when it is closed.
+- When resetting, all menus are reverted back to their original positions.
 
 ## Back
 ### backText
-- _Default value: `Back`_
+_Default value: `Back`_
+
+- Text used for the back button.
 
 ---
 
 ## Toggle
 ### toggleText
-- _Default value: `Please select`_
+_Default value: `Please select`_
 
+- Default text used for the toggle button.
 
 ### autoToggle
-- _Default value: `true`_
+_Default value: `true`_
 
+- Whether or not to update the toggle button text with the selected item(s).
 
 ### autoToggleLink
-- _Default value: `false`_
+_Default value: `false`_
+
+- Whether or not to update the toggle button text when a link is selected.
+- Requires `autoToggle` to be enabled.
 
 ---
 
 ## Title
 ### titleText
-- _Default value: `Please select`_
+_Default value: `Please select`_
+
+- Default title text
 
 ### autoTitle
-- _Default value: `true`_
+_Default value: `true`_
+
+- Whether or not to update the title text with the menu title.
+- The menu title is determined from the parent item.
