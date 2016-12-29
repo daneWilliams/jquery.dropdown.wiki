@@ -2,6 +2,7 @@
 * [Home](https://github.com/daneWilliams/jquery.dropdown/wiki)
 
 #### Usage
+* [Getting started](https://github.com/daneWilliams/jquery.dropdown/wiki/Getting-Started)
 * [Options](https://github.com/daneWilliams/jquery.dropdown/wiki/Options)
 
 #### API
