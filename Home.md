@@ -6,7 +6,7 @@ jQuery Dropdown is a flexible, cross-device replacement for form selects and mul
 
 ### [Options](https://github.com/daneWilliams/jquery.dropdown/wiki/Options)
  * [Animation](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#animation)
- * [Sizing/spacing](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#sizingspacing)
+ * [Positioning](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#sizingspacing)
  * [Keyboard navigation](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#keyboard-navigation)
  * [Nesting](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#nesting)
  * [Multi-select](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#multi-select)
