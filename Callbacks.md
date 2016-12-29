@@ -2,7 +2,7 @@ Almost every action performed by the dropdown is preceded and followed by a call
 
 ---
 
-Each event has a corresponding `:before` event, for example, `dropdown.open:before`. The same values are returned in the same order.
+Each event has a corresponding `:before` event which occurs before the event takes place, for example, `dropdown.open:before`.
 
 ---
 
