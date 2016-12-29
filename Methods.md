@@ -75,14 +75,14 @@ $(element).dropdown( 'closeMenu', '#menu-1', true );
 ### Add
 ````
 $(element).dropdown( 'addItem', {
-	id: null,		// HTML ID attribute
-	uid: null,		// Unique ID for this item
-	text: '',		// Text to display
-	value: null,	// Item value
-	url: null,		// URL
-	html: null,		// HTML to display instead of text
-	menu: false,	// Unique ID of the menu this item belongs to
-	parent: false,	// Unique ID of this item's parent
+	id: null,			// HTML ID attribute
+	uid: null,			// Unique ID for this item
+	text: '',			// Text to display
+	value: null,		// Item value
+	url: null,			// URL
+	html: null,			// HTML to display instead of text
+	menu: false,		// Unique ID of the menu this item belongs to
+	parent: false,		// Unique ID of this item's parent
 	children: {
 		menu:  false,	// Unique ID of the menu belonging to this item
 		title: '',		// Title for this item's menu
@@ -106,15 +106,39 @@ $(element).dropdown( 'getItem', $('#item-1') );
 $(element).dropdown( 'getItem', 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx' );
 ````
 
-### Get selected
+### Check if item is selected
+````
+if ( $(element).dropdown( 'selected', item ) ) {
 
-### Get value
+    ....
 
-### Get text
+}
+```
+
+### Get selected item(s)
+````
+$(element).dropdown( 'selected' );
+```
+
+### Get item value
+````
+$(element).dropdown( 'value', item );
+```
+
+### Get current value
+````
+$(element).dropdown( 'value' );
+```
+
+### Get item text
+````
+$(element).dropdown( 'text', item );
+```
 
 ### Select
+#### Individual item
 ```
-$(element).dropdown( 'select', '#item-1' );
+$(element).dropdown( 'select', item );
 ````
 #### By value(s)
 If `true` is passed as the second parameter, all currently selected items will be deselected.
