@@ -4,6 +4,10 @@ jQuery Dropdown is a flexible, cross-device replacement for form selects and mul
 
 ## Usage
 
+### [Getting Started](https://github.com/daneWilliams/jquery.dropdown/wiki/Getting-Started)
+ * [Initialising](https://github.com/daneWilliams/jquery.dropdown/wiki/Getting-Started#initialising)
+ * [Options](https://github.com/daneWilliams/jquery.dropdown/wiki/Getting-Started#Options)
+
 ### [Options](https://github.com/daneWilliams/jquery.dropdown/wiki/Options)
  * [Animation](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#animation)
  * [Positioning](https://github.com/daneWilliams/jquery.dropdown/wiki/Options#sizingspacing)
