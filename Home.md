@@ -34,12 +34,12 @@ jQuery Dropdown is a flexible, cross-device replacement for form selects and mul
  * [Select/deselect item](https://github.com/daneWilliams/jquery.dropdown/wiki/Methods#select)
 
 ### [Callbacks](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks)
- * [Open dropdown](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks#open)
- * [Close dropdown](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks#close)
+ * [Open dropdown](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks#open-dropdown)
+ * [Close dropdown](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks#close-dropdown)
  * [Resize](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks#resize)
  * [Reset](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks#reset)
- * [Open/close menu](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks#open-1)
- * [Select/deselect item](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks#select)
+ * [Open/close menu](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks#open-menu)
+ * [Select/deselect item](https://github.com/daneWilliams/jquery.dropdown/wiki/Callbacks#select-item)
 
 ---
 
