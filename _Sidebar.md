@@ -1,3 +1,5 @@
+* [Home](https://github.com/daneWilliams/jquery.dropdown/wiki)
+
 #### Usage
 * [Options](https://github.com/daneWilliams/jquery.dropdown/wiki/Options)
 
