@@ -7,3 +7,6 @@
 
 #### Extend
 * [angularJS support](https://github.com/daneWilliams/jquery.dropdown/issues/16#issuecomment-213050188)
+
+#### Upgrading
+* [v1 -> v2](https://github.com/daneWilliams/jquery.dropdown/wiki/v2-Upgrade)
