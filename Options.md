@@ -152,6 +152,12 @@ _Default value: `false`_
 - Whether or not to update the toggle button text when a link is selected.
 - Requires `autoToggle` to be enabled.
 
+### autoToggleHTML
+_Default value: `false`_
+
+- Replace the toggle text with HTML contents of selected item(s)
+- Requires `autoToggle` to be enabled.
+
 ---
 
 ## Title
